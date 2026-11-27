@@ -1,0 +1,13 @@
+.  Number-Guessing Game The program lets the user guess a secret number
+    and gives hints until they guess correctly. Concepts: loop,
+    conditional statements, random number generation, integer input,
+    f-string.
+
+2.  Simple Calculator The program asks the user for two numbers and an
+    operation, then displays the result. Concepts: conditional
+    statements, user input, type conversion, arithmetic operators,
+    f-string.
+
+3.  To-Do List The program lets the user add tasks, view the task list,
+    and return to the main menu. Concepts: list, loop, conditional
+    statements, append(), user input, f-string.
